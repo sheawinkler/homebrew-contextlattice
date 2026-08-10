@@ -1,6 +1,6 @@
 cask "contextlattice" do
-  version "4.0.10"
-  sha256 "06ff1e4e4f568c1f2a4439a37fce300692fb3b72282b20434924735f37c5216a"
+  version "4.0.11"
+  sha256 "e602ef629f204cc66303857d1ce3c1e3b3c6469aee3e98600a3d21bfd36b471c"
 
   url "https://github.com/sheawinkler/ContextLattice/releases/download/v#{version}/ContextLattice-macOS-universal.dmg",
       verified: "github.com/sheawinkler/ContextLattice/"
